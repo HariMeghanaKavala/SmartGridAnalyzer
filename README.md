@@ -48,7 +48,10 @@ smart-grid-analyzer/
    ├─ city_summaries/ # CSV summaries for each city
    └─ city_reports/   # JSON reports for each city
 ```
-
+### Note:
+Before running the project, please manually create the following empty input directories:
+* data/csv/
+* data/json/
 ## Example Commands to Run
 
 Run the full analysis:
